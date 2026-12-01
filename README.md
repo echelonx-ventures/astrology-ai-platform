@@ -371,3 +371,7 @@ This is an educational astrology platform. Readings are for entertainment purpos
 
 - Website: starpathastrology.com
 - Email: privacy@starpathastrology.com
+
+## Maintainer
+
+Conceived, specified and maintained by **Bipin Kumar** ([github.com/bipinkumar09](https://github.com/bipinkumar09)) at [Echelonx Ventures](https://github.com/echelonx-ventures).
